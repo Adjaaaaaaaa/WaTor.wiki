@@ -6,6 +6,6 @@
 
 
 ### Peut-on changer les paramètres ?
-→ Oui, dans `config.py` : nombre de requins/poissons, taille de la grille, cycles de reproduction, énergie requin...
+→ Oui, dans `config.py` : nombre de requins/thon, taille de la grille, cycles de reproduction, énergie initiale du requin...
 
 
