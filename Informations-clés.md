@@ -1,64 +1,45 @@
 # 🌊 Simulation **Wa-Tor**
 
-La simulation **Wa-Tor** (inspirée du modèle de simulation de la biologie des populations) représente un écosystème composé de deux types d'êtres vivants : les **thons** (ou *tuna*) et les **requins** (ou *sharks*).  
-L'objectif de cette simulation est d'observer l'interaction entre ces deux espèces : comment elles se déplacent, se reproduisent et interagissent dans un environnement toroïdal.
+La simulation **Wa-Tor** (inspirée du modèle de simulation de la biologie des populations) représente un écosystème composé de deux types d'êtres vivants : les **thons** (ou **tuna**) et les **requins** (ou **sharks**). L'objectif de cette simulation est de suivre l'interaction entre ces deux espèces, en observant comment elles se déplacent, se reproduisent et interagissent dans un environnement toroïdal.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4aa26298-9bdf-4252-8bf6-74f4944b9cd1" alt="Simulation Wa-Tor" width="400"/>
+  <img src="https://github.com/user-attachments/assets/4aa26298-9bdf-4252-8bf6-74f4944b9cd1" alt="Wa-Tor Simulation" width="400" />
 </p>
 
 ---
 
-## 🧬 Règles de la simulation
+## 🧾 Règles de la simulation
 
-### 🔁 **Comportement global**
+### ⚙️ **Comportement global :**
 
-- **Monde toroïdal** : la planète Wa-Tor est circulaire ; les bords de la grille sont connectés (haut/bas et gauche/droite). Cela évite les effets de bord et simule un monde continu.
-- **Taille du monde** : la taille de la grille (largeur et hauteur) doit être suffisamment grande pour permettre l’évolution naturelle des populations.
-- **Équilibre délicat** : un petit changement de paramètre peut provoquer l’extinction d’une espèce ou au contraire une cohabitation stable.
+- Monde toroïdal : la nature toroïdale de la planète Wa-Tor est essentielle pour éviter les "bords" dans la simulation. Cela signifie que les entités peuvent se déplacer librement sur la grille sans rencontrer de limites, reflétant la continuité d'un écosystème réel.
+- Taille du monde : la taille de la grille (largeur et hauteur) doit être suffisante pour permettre aux populations de poissons et de requins de croître sans être trop à l'étroit. Une grille trop petite peut entraîner des extinctions rapides.
+- Équilibre délicat : la dynamique entre les poissons et les requins est très sensible. Un petit changement dans les paramètres initiaux ou les règles peut entraîner des résultats très différents, allant de l'extinction des deux espèces à leur coexistence harmonieuse.
 
----
-
-### 🕒 **Évolution du temps : les *chronons***
-
-À chaque **cycle de simulation** (appelé *chronon*) :
-
-1. Tous les thons et requins agissent dans un **ordre aléatoire**.
-2. Chaque entité peut :
-   - se déplacer,
-   - se reproduire,
-   - (requin uniquement) manger.
-
-La simulation continue jusqu’à :
-- l’extinction d’une espèce (thon ou requin),
-- ou l’arrêt manuel par l’utilisateur.
+- ⏱️ **Évolution du temps (chronons)** : à chaque **cycle** de simulation (un "chronon"), tous les thons et les requins agissent dans un ordre aléatoire, se déplacent, mangent ou se reproduisent.
+- ❌ **Victoire et extinction** : le système continue jusqu'à ce que l'une des espèces (thon ou requin) disparaisse complètement, ou que la simulation soit manuellement arrêtée par l'utilisateur.
 
 ---
 
-## 🔁 **Cycle d’un chronon**
+## 🔁 Récapitulatif des actions dans un chronon
 
-| Étape | Description |
-|-------|-------------|
-| 1. **Mouvement** | Déplacement aléatoire. Les requins priorisent les cases contenant des thons. |
-| 2. **Reproduction** | Chaque entité peut se reproduire après un certain nombre de chronons. |
-| 3. **Alimentation** *(requins uniquement)* | Si un requin mange un thon, il gagne de l’énergie. Sinon, son énergie diminue. |
+1. **Mouvement** : chaque thon et requin se déplace de manière aléatoire, mais les requins préfèrent se déplacer vers les thons s'ils en trouvent.
+2. **Reproduction** : les thons et les requins se reproduisent lorsqu'ils atteignent l'âge de reproduction.
+3. **Alimentation** *(pour les requins uniquement)* : les requins mangent les thons lorsqu'ils sont à côté de ceux-ci, augmentant ainsi leur énergie.
 
 ---
 
 ## 🐟 Thons
 
-- Se déplacent aléatoirement.
-- Se reproduisent après `TUNA_REPRODUCTION_TIME` chronons.
-- **Ne mangent pas**, ne meurent que de vieillesse (si vieillesse activée).
+- N'ont pas besoin de manger.
+- Se concentrent uniquement sur la reproduction et le mouvement.
 
 ## 🦈 Requins
 
-- Se déplacent aléatoirement, mais cherchent les thons.
-- Se reproduisent après `SHARK_REPRODUCTION_TIME` chronons.
-- **Doivent manger des thons** pour survivre.
-- Perdent de l’énergie à chaque chronon.
-- Gagnent de l’énergie en mangeant (`SHARK_ENERGY_GAIN`).
-- Meurent si leur énergie tombe à zéro.
+- Dépendent de l'énergie gagnée en mangeant des thons pour survivre.
+- Si les requins ne mangent pas, leur énergie diminue progressivement.
+- Ils meurent si cette énergie atteint zéro.
+- Les requins ont une énergie initiale. Si cette valeur est trop faible, ils mourront rapidement de faim. Si elle est trop élevée, ils domineront le monde.
 
 ---
 
@@ -79,7 +60,4 @@ La simulation continue jusqu’à :
 
 ## ✅ Conclusion
 
-Cette simulation modélise un **système écologique simple** basé sur les interactions entre **prédateurs (requins)** et **proies (thons)**.  
-Les résultats peuvent varier fortement selon les **paramètres choisis**, illustrant la **fragilité des écosystèmes naturels**.
-
----
+La simulation modélise un **système écologique simple** où les interactions entre proies et prédateurs sont observées sur une grille. Les thons se déplacent et se reproduisent, tandis que les requins chassent les thons pour se nourrir, se reproduire et survivre.
