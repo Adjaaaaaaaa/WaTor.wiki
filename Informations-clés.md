@@ -14,7 +14,7 @@ La simulation **Wa-Tor** (inspirée du modèle de simulation de la biologie des 
 
 - Monde toroïdal : la nature toroïdale de la planète Wa-Tor est essentielle pour éviter les "bords" dans la simulation. Cela signifie que les entités peuvent se déplacer librement sur la grille sans rencontrer de limites, reflétant la continuité d'un écosystème réel.
 
-- ⏱️ **Évolution du temps (chronons)** : à chaque **cycle** de simulation (un "chronon"), tous les thons et les requins effectuent une action : se déplacer, manger ou se reproduire.
+- ⏱️ **Évolution du temps (chronons)** : à chaque **cycle** de simulation (un "chronon"), tous les thons et les requins effectuent une action : se déplacer, manger (pour les requins uniquement) ou se reproduire.
 
 
 ---
