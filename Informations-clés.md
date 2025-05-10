@@ -6,7 +6,7 @@ Voici les **règles de la simulation** appliquées à chaque type d'entité (tho
 
 ### 1. **Le Thon (Tuna) :**
 
-Les thons sont des **herbivores** ou des **proies** dans cette simulation. Ils ont plusieurs caractéristiques :
+Les thons sont des **proies** dans cette simulation. Ils ont plusieurs caractéristiques :
 
 - **Mouvement :**
     - Un thon se déplace de manière aléatoire vers une case adjacente vide (parmi ses voisins directs : haut, bas, gauche, droite).
