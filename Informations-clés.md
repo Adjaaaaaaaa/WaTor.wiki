@@ -1,10 +1,12 @@
 
 
-La simulation **Wa-Tor** (ou **World of Water**, inspirée du modèle de simulation de la biologie des populations) représente un écosystème composé de deux types d'êtres vivants : les **thon** (ou **tuna**) et les **requins** (ou **sharks**). L'objectif de cette simulation est de suivre l'interaction entre ces deux espèces, en observant comment elles se déplacent, se reproduisent et interagissent dans un environnement clos.
+La simulation **Wa-Tor** (ou **World of Water**, inspirée du modèle de simulation de la biologie des populations) représente un écosystème composé de deux types d'êtres vivants : les **thon** (ou **tuna**) et les **requins** (ou **sharks**). L'objectif de cette simulation est de suivre l'interaction entre ces deux espèces, en observant comment elles se déplacent, se reproduisent et interagissent dans un environnement toroidal.
 ![image](https://github.com/user-attachments/assets/f179bc87-bd62-421a-ac34-5700cfb42bae)
 
 
 Voici les **règles de la simulation** appliquées à chaque type d'entité (thon et requin) :
+● Monde toroidal: La nature toroïdale de la planète Wa-Tor est essentielle pour éviter les "bords" dans la simulation. Cela signifie que les entités peuvent se déplacer librement sur la grille sans rencontrer de limites, reflétant la continuité d'un écosystème réel.
+● Équilibre délicat: La dynamique entre les poissons et les requins est très sensible. Un petit changement dans les paramètres initiaux ou les règles peut entraîner des résultats très différents, allant de l'extinction des deux espèces à leur coexistence harmonieuse.
 - **Chronon:** Un chronon est une unité de temps discrète dans la simulation. À chaque chronon, chaque poisson et requin sur la planète effectue une action : se déplacer, manger ou se reproduire.
 
 - **Grille :** La simulation se déroule dans une grille bidimensionnelle, avec des cellules qui peuvent contenir soit un thon, un requin, ou être vides.
