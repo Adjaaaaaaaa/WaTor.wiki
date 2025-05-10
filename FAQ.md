@@ -1,5 +1,5 @@
 
-# FAQ
+
 
 ### La simulation ne démarre pas
 → Vérifie que Python est installé, et que les dépendances sont bien installées avec `pip install -r requirements.txt`.
