@@ -1,6 +1,6 @@
 La simulation **Wa-Tor** (inspirée du modèle de simulation de la biologie des populations) représente un écosystème composé de deux types d'êtres vivants : les **thon** (ou **tuna**) et les **requins** (ou **sharks**). L'objectif de cette simulation est de suivre l'interaction entre ces deux espèces, en observant comment elles se déplacent, se reproduisent et interagissent dans un environnement toroïdal.
 
-![image](https://github.com/user-attachments/assets/4aa26298-9bdf-4252-8bf6-74f4944b9cd1)
+                              ![image](https://github.com/user-attachments/assets/4aa26298-9bdf-4252-8bf6-74f4944b9cd1)
 
 
 Voici les **règles de la simulation** appliquées à chaque type d'entité (thon et requin) :
