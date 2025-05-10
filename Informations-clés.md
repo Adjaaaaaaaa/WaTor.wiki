@@ -10,7 +10,7 @@ La simulation **Wa-Tor** (inspirée du modèle de simulation de la biologie des 
 
 ## 🧾 Règles de la simulation
 
-### ⚙️ **Comportement global **
+### ⚙️ Comportement global 
 
 - Monde toroïdal : la nature toroïdale de la planète Wa-Tor est essentielle pour éviter les "bords" dans la simulation. Cela signifie que les entités peuvent se déplacer librement sur la grille sans rencontrer de limites, reflétant la continuité d'un écosystème réel.
 
