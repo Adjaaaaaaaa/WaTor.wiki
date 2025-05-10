@@ -54,7 +54,7 @@ La dynamique entre les thons et les requins est très sensible. Un petit changem
 | `NB_SHARK` | Nombre initial de requins |
 | `TUNA_REPRODUCTION_TIME` | Temps de reproduction d’un thon |
 | `SHARK_REPRODUCTION_TIME` | Temps de reproduction d’un requin |
-| `SHARK_INITIAL_ENERGY` | Énergie de départ d’un requin |
+| `SHARK_INITIAL_ENERGY` | Énergie initiale d’un requin |
 | `SHARK_ENERGY_GAIN` | Énergie gagnée lorsqu’un requin mange un thon |
 
 ---
