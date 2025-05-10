@@ -34,11 +34,11 @@ La simulation **Wa-Tor** (inspirée du modèle de simulation de la biologie des 
 - Préfèrent se déplacer vers une case vide.
 
 ## 🦈 Requins
-- Les requins préfèrent se déplacer vers les thons s'ils en trouvent
-- Ils gagnent de l'énergie en mangeant des thons.
-- Les requins ont une énergie initiale. 
+- Préfèrent se déplacer vers les thons s'ils en trouvent
+- Gagnent de l'énergie en mangeant des thons.
+- Ont une énergie initiale. 
 - Perdent de l’énergie à chaque chronon.
-- Ils meurent si cette énergie atteint zéro.
+- Meurent si cette énergie atteint zéro.
 
 
 ---
