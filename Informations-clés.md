@@ -10,7 +10,7 @@ La simulation **Wa-Tor** (inspirée du modèle de simulation de la biologie des 
 
 ## 🧾 Règles de la simulation
 
-### ⚙️ **Comportement global :**
+### ⚙️ **Comportement global **
 
 - Monde toroïdal : la nature toroïdale de la planète Wa-Tor est essentielle pour éviter les "bords" dans la simulation. Cela signifie que les entités peuvent se déplacer librement sur la grille sans rencontrer de limites, reflétant la continuité d'un écosystème réel.
 
@@ -19,7 +19,7 @@ La simulation **Wa-Tor** (inspirée du modèle de simulation de la biologie des 
 
 ---
 
-## 🔁 Récapitulatif des actions dans un chronon
+### 🔁 Récapitulatif des actions dans un chronon
 
 1. **Mouvement** : chaque thon et requin se déplace de manière aléatoire vers une case adjacente (parmi ses voisins directs : haut, bas, gauche, droite). 
 2. **Reproduction** : les thons et les requins se reproduisent lorsqu'ils atteignent l'âge de reproduction.
@@ -27,13 +27,13 @@ La simulation **Wa-Tor** (inspirée du modèle de simulation de la biologie des 
 
 ---
 
-## 🐟 Thons
+### 🐟 Thons
 
 - N'ont pas besoin de manger.
 - Se concentrent uniquement sur la reproduction et le mouvement.
 - Préfèrent se déplacer vers une case vide.
 
-## 🦈 Requins
+### 🦈 Requins
 - Préfèrent se déplacer vers les thons s'ils en trouvent
 - Gagnent de l'énergie en mangeant des thons.
 - Ont une énergie initiale. 
@@ -43,7 +43,7 @@ La simulation **Wa-Tor** (inspirée du modèle de simulation de la biologie des 
 
 ---
 
-## ⚙️ Paramètres de configuration
+### ⚙️ Paramètres de configuration
 La dynamique entre les thons et les requins est très sensible. Un petit changement dans les paramètres initiaux ou les règles peut entraîner des résultats très différents, allant de l'extinction des deux espèces à leur coexistence harmonieuse.
 
 | Paramètre | Description |
