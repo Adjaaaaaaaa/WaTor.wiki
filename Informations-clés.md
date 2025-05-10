@@ -1,6 +1,6 @@
 
 
-La simulation **Wa-Tor** (ou **World of Water**, inspirée du modèle de simulation de la biologie des populations) représente un écosystème composé de deux types d'êtres vivants : les **thon** (ou **tuna**) et les **requins** (ou **sharks**). L'objectif de cette simulation est de suivre l'interaction entre ces deux espèces, en observant comment elles se déplacent, se reproduisent et interagissent dans un environnement toroidal.
+Wa-Tor est une simulation de dynamique de population inventée par A. K. Dewdney. Cette simulation se déroule sur une planète appelée Wa-Tor, qui est entièrement couverte d'eau et a la forme d'un torus (un anneau). Deux types d'entités peuplent cette planète : les requins et les poissons. Ces créatures interagissent selon des règles simples, générant des comportements complexes. Vous pouvez trouver plus d’informations sur la page wikipedia de Wa-Tor.
 ![image](https://github.com/user-attachments/assets/f179bc87-bd62-421a-ac34-5700cfb42bae)
 
 
